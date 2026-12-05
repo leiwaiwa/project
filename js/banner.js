@@ -7,7 +7,7 @@
   var PRESETS = {
     glass: {                           // 条纹玻璃（颜色取自你的图标）
       colors: ['#e6ad35','#aae023', '#22c79e',  '#293dec', '#ed3ee2'],
-      bg: '#723ce5', glass: 0.10, ribs: 40, speed: 1.0, sharp: 3.8, grain: 0.0, glow: 0.14
+      bg: '#723ce5', glass: 0.08, ribs: 40, speed: 1.0, sharp: 2.8, grain: 0.0, glow: 0.14
     },
     dreamy: {                          // 柔和粉彩，无颗粒
       colors: ['#FFE14D', '#FF8FC2', '#3E8BFF', '#FFC2DA', '#FF9E5E'],
